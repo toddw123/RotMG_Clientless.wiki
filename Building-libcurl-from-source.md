@@ -55,9 +55,8 @@ This next part is optional but i like to copy the entire folder and move it dire
 
 Now that you have curl downloaded and installed the last thing you need to do is edit the projects BuildMacros.props file to have the correct paths in it. Using my paths as an example, i told you that i moved the folder from the build directory to my C:\ directory. So my BuildMacros.props looks like this:
 
-`<CURL_INCLUDE>C:\libcurl-vc-x86-release-dll-ipv6-sspi-winssl\include</CURL_INCLUDE>`
-
-`<CURL_LIB>C:\libcurl-vc-x86-release-dll-ipv6-sspi-winssl\lib</CURL_LIB>`
+* `<CURL_INCLUDE>C:\libcurl-vc-x86-release-dll-ipv6-sspi-winssl\include</CURL_INCLUDE>`
+* `<CURL_LIB>C:\libcurl-vc-x86-release-dll-ipv6-sspi-winssl\lib</CURL_LIB>`
 
 
 ## DONE!
