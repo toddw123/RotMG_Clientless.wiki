@@ -4,6 +4,7 @@
 
 To quote directly from openssl.org:
 > OpenSSL is an open source project that provides a robust, commercial-grade, and full-featured toolkit for the Transport Layer Security (TLS) and Secure Sockets Layer (SSL) protocols. It is also a general-purpose cryptography library
+
 For the purposes of this project, we are only relying on the cryptography portion of OpenSSL.
 
 ### What to download?
