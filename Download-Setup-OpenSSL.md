@@ -25,9 +25,10 @@ So what one should i download? Currently, the download you want is [Win32 OpenSS
 Once your download has finished simply run it and follow the setup. It will most-likely ask to extract the files to "C:\OpenSSL-Win32", and i will continue under the assumption that you didnt change this.
 
 Let the extraction complete and then go and open your "BuildMacros.props" file for editing. Now that you have OpenSSL downloaded and extracted you need to fill in the OpenSSL path variables to point to where you just extracted everything. If you extracted the files to the default location, you should be able to copy this exactly:
-`<OPENSSL_INCLUDE>C:\OpenSSL-Win32\include</OPENSSL_INCLUDE>`
 
-`<OPENSSL_LIB>C:\OpenSSL-Win32\lib\VC</OPENSSL_LIB>`
+* `<OPENSSL_INCLUDE>C:\OpenSSL-Win32\include</OPENSSL_INCLUDE>`
+* `<OPENSSL_LIB>C:\OpenSSL-Win32\lib\VC</OPENSSL_LIB>`
+
 If you changed where OpenSSL extracted too, all you need to change in the above settings are "C:\OpenSSL-Win32\" to point to where you extracted it. Make sure the lib path has the extra "\VC" on it as well if you want to avoid any potential errors.
 
 ### Done!
