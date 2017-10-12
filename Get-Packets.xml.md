@@ -23,6 +23,10 @@ You can use this regex I built on www.regexr.com along with the list function to
 Regex:    
 `, "(.+)".\n.*?([0-9]+)`    
 List formatting:    
-`<Packet>\n  <PacketName>$1</PacketName>\n  <PacketID>$2</PacketID>\n`    
+`<Packet>\n  <PacketName>$1</PacketName>\n  <PacketID>$2</PacketID>\n</Packet>\n`    
 
-![](https://i.imgur.com/Q5HdeLv.png)    
+![](https://i.imgur.com/p0k0qEM.png)    
+
+Now paste the output from the list function into a packets.xml file.
+Add `<Packets>` at the beginning and a closing `</Packets>` at the end.
+Enjoy your updated packets, and maybe poke around in the decompiled client?
