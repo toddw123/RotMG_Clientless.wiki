@@ -27,6 +27,6 @@ List formatting:
 
 ![](https://i.imgur.com/p0k0qEM.png)    
 
-Now paste the output from the list function into a packets.xml file.
-Add `<Packets>` at the beginning and a closing `</Packets>` at the end.
-Enjoy your updated packets, and maybe poke around in the decompiled client?
+Now paste the output from the list function into a packets.xml file.   
+Add `<Packets>` at the beginning and a closing `</Packets>` at the end.   
+Enjoy your updated packets, and maybe poke around in the decompiled client?   
