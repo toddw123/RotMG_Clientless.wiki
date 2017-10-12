@@ -2,18 +2,18 @@ This is a tutorial for finding the updated packet ID's. I haven't seen one for t
 
 ### First: 
 Download and compile RABCDAsm: https://github.com/CyberShadow/RABCDAsm
-# Second: 
+### Second: 
 Run abcexport on your rotmg.swf (I'm assuming you have abcexport and rotmg.swf in the current directory):
 `./abcexport ./rotmg.swf`
 Run rabcdasm on the rotmg-0.abc file:
 `./rabcdasm ./rotmg-0.abc`
-# Third: 
+### Third: 
 Navigate into the folder, rotmg-0 created by rabcdasm.
 rotmg-0/kabam/rotmg/messaging/impl
-# Fourth: 
+### Fourth: 
 Open GameServerConnection.class.asasm and search for the string "kabam.rotmg.messaging.impl:GameServerConnection/class/init". 
 Below it you will find the packet ID and corresponding packet name.
-# Fifth:
+### Fifth:
 You can use this regex I built on www.regexr.com along with the list function to format a packets.xml file:
 Regex:
 `, "(.+)".\n.*?([0-9]+)`
