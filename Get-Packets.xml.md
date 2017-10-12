@@ -15,7 +15,7 @@ rotmg-0/kabam/rotmg/messaging/impl
 
 ### Fourth:    
 Open GameServerConnection.class.asasm and search for the string "kabam.rotmg.messaging.impl:GameServerConnection/class/init".     
-Below it you will find the packet ID and corresponding packet name. 
+Below it you will find the packet ID and corresponding packet name:
 ![](https://i.imgur.com/P2nClp5.png)   
 
 ### Fifth:    
