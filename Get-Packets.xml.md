@@ -15,7 +15,7 @@ rotmg-0/kabam/rotmg/messaging/impl
 
 ### Fourth:    
 Open GameServerConnection.class.asasm and search for the string "kabam.rotmg.messaging.impl:GameServerConnection/class/init".     
-Below it you will find the packet ID and corresponding packet name:
+Below it you will find the packet ID and corresponding packet name:   
 ![](https://i.imgur.com/P2nClp5.png)   
 
 ### Fifth:    
@@ -25,4 +25,4 @@ Regex:
 List formatting:    
 `<Packet>\n  <PacketName>$1</PacketName>\n  <PacketID>$2</PacketID>\n`    
 
-![Using regexr](https://i.imgur.com/Q5HdeLv.png)    
+![](https://i.imgur.com/Q5HdeLv.png)    
